@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Alberto 👋
 
-<!--
-**AlbertoGMo/AlbertoGMo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I enjoy exploring new technologies, understanding how things work under the hood, and contributing to open-source projects.
 
-Here are some ideas to get you started:
+## Open Source
+django-jinja-i18n — Maintainer of a Django extension.
+django-bolt — Contributing to an open-source Python web framework.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠️ Technologies & Interests
+Python & backend development
+Web frameworks and API design
+Data Science & AI
+Open-source software
+
+📫 Find me
+GitHub: @AlbertoGMo
